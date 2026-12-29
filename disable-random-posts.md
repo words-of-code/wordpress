@@ -1,8 +1,8 @@
-This is my backup of the best write up on the `/random/` topic: https://andersnoren.se/wordpress-tutorials/how-to-turn-off-the-random-url-in-wordpress/
+This is my backup of the best article I've found on the `/random/` topic: https://andersnoren.se/wordpress-tutorials/how-to-turn-off-the-random-url-in-wordpress/
 
 # How to turn off the /random/ URL in WordPress
 
-WordPress 7.2 adds a [https://make.wordpress.org/core/2026/11/05/your-content-is-going-to-get-more-random/][new feature] that sends visitors to a random post on your site when they visit `/random/`. It's turned on by default for every site, and there's no setting to turn it off. If you'd rather not have it on your site, you need a line of code.
+WordPress 7.2 adds a [new feature](https://make.wordpress.org/core/2026/11/05/your-content-is-going-to-get-more-random/) that sends visitors to a random post on your site when they visit `/random/`. It's turned on by default for every site, and there's no setting to turn it off. If you'd rather not have it on your site, you need a line of code.
 
 In this tutorial, we'll take a look at what the feature does, how to turn it off, and how to keep it but limit which posts it picks from.
 
@@ -39,7 +39,7 @@ There are a few cases where turning it off makes sense, though:
 
 There's no interface setting for turning off the new random feature, but fortunately, doing so in code is very straightforward thanks to the new `wp_enable_random_content_redirect` filter. The best place for it is a must-use plugin, so it keeps working whichever theme you use, and can't be deactivated by accident.
 
-If you'd rather not add code, the [No Random Posts][https://wordpress.org/plugins/no-random-posts/] plugin by Jono Alderson does the same thing, and you can install it before updating to 7.2.
+If you'd rather not add code, the [No Random Posts](https://wordpress.org/plugins/no-random-posts/) plugin by Jono Alderson does the same thing, and you can install it before updating to 7.2.
 
 1. Connect to your site with SFTP or your host's file manager, and go to the `wp-content` folder.
 2. Create a folder called `mu-plugins`, if there isn't one there already.
@@ -61,7 +61,7 @@ When it's turned off, there are no `/random/` URLs, the "Random base" field disa
 
 ## How to exclude some content instead
 
-I don't mind having the new random feature on my own site, but there's some content I'd rather it didn't surface. Nothing embarrassing, mind you – I'm completely open about my [Daring Fireball][https://daringfireball.net/]-inspired link blogging phase – but I switched from writing in Swedish to English back in 2014. Since most of my readers are international, I've left all of my Swedish posts out of the random picks with a `date_query`.
+I don't mind having the new random feature on my own site, but there's some content I'd rather it didn't surface. Nothing embarrassing, mind you – I'm completely open about my [Daring Fireball](https://daringfireball.net/)-inspired link blogging phase – but I switched from writing in Swedish to English back in 2014. Since most of my readers are international, I've left all of my Swedish posts out of the random picks with a `date_query`.
 
 There are plenty of other ways to exclude content, though. Let's go through a few of them.
 
